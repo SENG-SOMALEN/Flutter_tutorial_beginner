@@ -25,7 +25,7 @@
             "name": "Container Widget",
             "request": "launch",
             "type": "dart",
-            "program": "lib/Row_Widget/main.dart"
+            "program": "lib/Navigations_Widget/main.dart"
         }
     ]
 }
